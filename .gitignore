@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Salidas generadas: NUNCA se versionan.
+# app.py recalcula todo en memoria al arrancar (ver run.ejecutar_pipeline),
+# y `python run.py` los regenera en disco para uso local/CLI. Versionar
+# estos archivos rompería la reproducibilidad del pipeline.
+output/*.csv
+output/*.json
+saved_models/*.joblib
+
+# input/*.csv SÍ se versiona: es la única entrada que la app necesita para
+# calcular todo desde cero en el despliegue.
+
+# SO / editor
+.DS_Store
+.vscode/
+.idea/
